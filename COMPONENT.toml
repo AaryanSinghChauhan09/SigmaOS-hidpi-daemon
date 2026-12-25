@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-hidpi-daemon"
+tier = 2
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "SigmaOS Wayland/X11 per-display fractional scaling & mixed-DPI policy daemon"
+upstream = []
+
+[contract]
+provides = ["hidpi-daemon","fractional-scaling" "per-monitor-dpi"]
+depends_on = ["SigmaOS-display-manager"]
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
