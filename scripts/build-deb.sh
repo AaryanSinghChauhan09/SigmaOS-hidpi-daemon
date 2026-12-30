@@ -74,8 +74,8 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: SigmaOS Wayland/X11 per-display fractional scaling & mixed-DPI policy daemon (Si
- SigmaOS Wayland/X11 per-display fractional scaling & mixed-DPI policy daemon (Si
+Description: Per-display fractional scaling and mixed-DPI policy daemon
+ SigmaOS Wayland/X11 per-display fractional scaling & mixed-DPI policy daemon
 CTL
 
 mkdir -p "$OUT"
