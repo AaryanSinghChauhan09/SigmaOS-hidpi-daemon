@@ -19,3 +19,16 @@
 - Read `.agents/skills/sigmaos-hidpi-daemon-maintenance/SKILL.md` before making changes.
 - **Comparable Open-Source OS Benchmarks:** Devuan init-freedom, systemd unit/socket activation, OpenRC dependency graphs, runit/s6 lightweight supervision, FreeBSD rc.d.
 - Follow SigmaOS engineering standards: no stubs, SigmaOS identity only, single `main` branch, zero hardcoded secrets, AAA + FIRST tests.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Add live DRM/Wayland output hotplug listener
+- **Test evidence:** cargo test --offline (2 AAA integration tests: mixed-DPI 4K+1080p scale calculation & dry-run/apply output, zero-dimension & traversal guards)
+- Declared next milestone: Add live DRM/Wayland output hotplug listener
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
