@@ -8,18 +8,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-hidpi-daemon
 - **Description:** SigmaOS Wayland/X11 per-display fractional scaling & mixed-DPI policy daemon
-- **Implementation:** Rust — 3 source file(s), ~351 LOC
+- **Implementation:** Rust — 3 source file(s), ~351 LOC + 2 shell script(s), ~181 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: scaffold SigmaOS-hidpi-daemon component (2026-12-25)
-- **Working tree:** 12 uncommitted change(s)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-hidpi-daemon.git
 - **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Registry:** declared in COMPONENTS.toml
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** hidpi-daemon, fractional-scaling, per-monitor-dpi
 - **Depends on:** SigmaOS-display-manager
 
