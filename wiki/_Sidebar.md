@@ -1,6 +1,7 @@
 ## SigmaOS-hidpi-daemon
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-hidpi-daemon — Development Plan
 - [HIDPI-DAEMON_Wiki](HIDPI-DAEMON_Wiki.md) — SigmaOS-hidpi-daemon Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-hidpi-daemon — Regression Matrix
 - [SIGMAOS-HIDPI-DAEMON_Wiki](SIGMAOS-HIDPI-DAEMON_Wiki.md) — SigmaOS-SigmaOS-hidpi-daemon Component Wiki
