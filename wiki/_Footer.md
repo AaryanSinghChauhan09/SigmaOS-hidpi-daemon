@@ -1,0 +1,1 @@
+**SigmaOS-hidpi-daemon** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-hidpi-daemon) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-hidpi-daemon/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
